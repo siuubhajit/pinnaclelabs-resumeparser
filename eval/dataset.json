@@ -1,0 +1,242 @@
+[
+  {
+    "id": "eval-01",
+    "text": "Arjun Mehta\narjun.mehta@example.dev | +91 98201 55123 | github.com/arjunmehta-dev\nSUMMARY\nBackend engineer.\nSKILLS\nPython, FastAPI, JS, SQLite, Docker\nEXPERIENCE\nSoftware Engineer - Northstar Systems (Jan 2023 - Present)\n- Built FastAPI pipelines serving 12,000 requests/day.\nEDUCATION\nB.Tech Computer Science - Pune Institute of Technology (2017 - 2021)",
+    "expected": {
+      "name": "Arjun Mehta",
+      "email": "arjun.mehta@example.dev",
+      "phone": "+91 98201 55123",
+      "skills": ["Python", "FastAPI", "JavaScript", "SQLite", "Docker"],
+      "companies": ["Northstar Systems"],
+      "institutions": ["Pune Institute of Technology"]
+    }
+  },
+  {
+    "id": "eval-02",
+    "text": "Maya Nair\nmaya.nair@example.dev | +1 415 555 0192 | linkedin.com/in/mayanair\nSKILLS\nPython, PyTorch, scikit-learn, Pandas, NumPy, PostgreSQL\nEXPERIENCE\nML Engineer - ClearLedger AI (Mar 2022 - Present)\n- Deployed Qwen2.5 pipelines lowering latency by 55%.\nEDUCATION\nM.S. Data Science - Riverdale University (2020 - 2022)",
+    "expected": {
+      "name": "Maya Nair",
+      "email": "maya.nair@example.dev",
+      "phone": "+1 415 555 0192",
+      "skills": ["Python", "PyTorch", "scikit-learn", "Pandas", "NumPy", "PostgreSQL"],
+      "companies": ["ClearLedger AI"],
+      "institutions": ["Riverdale University"]
+    }
+  },
+  {
+    "id": "eval-03",
+    "text": "Elena Vance\nelena.vance@example.dev | +1 206 555 0148 | github.com/elenavance-fe\nSKILLS\nReact, TypeScript, Material UI, Vite, TanStack Query, Git\nEXPERIENCE\nSenior Frontend Engineer - MetricGrid Corp (Feb 2022 - Present)\n- Architected MUI design system across 6 product teams.\nEDUCATION\nB.S. Computer Science - Pacific State University (2016 - 2020)",
+    "expected": {
+      "name": "Elena Vance",
+      "email": "elena.vance@example.dev",
+      "phone": "+1 206 555 0148",
+      "skills": ["React", "TypeScript", "Material UI", "Vite", "TanStack Query", "Git"],
+      "companies": ["MetricGrid Corp"],
+      "institutions": ["Pacific State University"]
+    }
+  },
+  {
+    "id": "eval-04",
+    "text": "Rohan Kulkarni\nrohan.kulkarni@example.dev | +91 98110 22334\nSKILLS\nLinux, Docker, Kubernetes, Terraform, AWS, CI/CD, Python\nEXPERIENCE\nPlatform Engineer - CloudForge Labs (Jan 2022 - Present)\n- Managed k8s clusters handling 15,000 rpm.\nEDUCATION\nB.E. Information Technology - Mumbai Tech Institute (2017 - 2021)",
+    "expected": {
+      "name": "Rohan Kulkarni",
+      "email": "rohan.kulkarni@example.dev",
+      "phone": "+91 98110 22334",
+      "skills": ["Linux", "Docker", "Kubernetes", "Terraform", "AWS", "CI/CD", "Python"],
+      "companies": ["CloudForge Labs"],
+      "institutions": ["Mumbai Tech Institute"]
+    }
+  },
+  {
+    "id": "eval-05",
+    "text": "Sofia Alvarez\nsofia.alvarez@example.dev | +1 512 555 0134 | github.com/sofiaalvarez\nSKILLS\nGo, PostgreSQL, Redis, Docker, GraphQL, Git\nEXPERIENCE\nBackend Systems Engineer - Streamline Cloud (Jul 2021 - Nov 2024)\n- Cut Redis cache miss rates by 35%.\nEDUCATION\nB.S. Software Engineering - Austin Technical College (2017 - 2021)",
+    "expected": {
+      "name": "Sofia Alvarez",
+      "email": "sofia.alvarez@example.dev",
+      "phone": "+1 512 555 0134",
+      "skills": ["Go", "PostgreSQL", "Redis", "Docker", "GraphQL", "Git"],
+      "companies": ["Streamline Cloud"],
+      "institutions": ["Austin Technical College"]
+    }
+  },
+  {
+    "id": "eval-06",
+    "text": "Daniel Kim\ndaniel.kim@example.dev | +1 650 555 0175\nSKILLS\nJava, Spring Boot, MySQL, Kafka, Docker, Jenkins\nEXPERIENCE\nSoftware Developer - FinBridge Corp (May 2020 - Present)\n- Processed 200k daily payment events via Apache Kafka.\nEDUCATION\nB.S. Computer Engineering - Bayview University (2016 - 2020)",
+    "expected": {
+      "name": "Daniel Kim",
+      "email": "daniel.kim@example.dev",
+      "phone": "+1 650 555 0175",
+      "skills": ["Java", "Spring Boot", "MySQL", "Apache Kafka", "Docker", "CI/CD"],
+      "companies": ["FinBridge Corp"],
+      "institutions": ["Bayview University"]
+    }
+  },
+  {
+    "id": "eval-07",
+    "text": "Nadia Petrova\nnadia.petrova@example.dev | +44 20 7946 0912 | linkedin.com/in/nadiapetrova\nSKILLS\nPython, SQL, Snowflake, Airflow, BigQuery, Power BI\nEXPERIENCE\nAnalytics Engineer - Beacon Retail (Sep 2021 - Present)\n- Built Airflow ELT DAGs across 40 BigQuery tables.\nEDUCATION\nM.Sc. Business Analytics - Thames Polytechnic (2019 - 2021)",
+    "expected": {
+      "name": "Nadia Petrova",
+      "email": "nadia.petrova@example.dev",
+      "phone": "+44 20 7946 0912",
+      "skills": ["Python", "SQL", "Snowflake", "Airflow", "BigQuery", "Power BI"],
+      "companies": ["Beacon Retail"],
+      "institutions": ["Thames Polytechnic"]
+    }
+  },
+  {
+    "id": "eval-08",
+    "text": "Liam O'Connor\nliam.oconnor@example.dev | +1 312 555 0118\nSKILLS\nTypeScript, Next.js, React, Tailwind CSS, PostgreSQL, Playwright\nEXPERIENCE\nFull Stack Developer - CivicPortal Inc (Jan 2021 - Oct 2024)\n- Delivered Playwright E2E coverage across 18 checkout workflows.\nEDUCATION\nB.A. Computer Science - Midwest State College (2017 - 2020)",
+    "expected": {
+      "name": "Liam O'Connor",
+      "email": "liam.oconnor@example.dev",
+      "phone": "+1 312 555 0118",
+      "skills": ["TypeScript", "Next.js", "React", "Tailwind CSS", "PostgreSQL", "Playwright"],
+      "companies": ["CivicPortal Inc"],
+      "institutions": ["Midwest State College"]
+    }
+  },
+  {
+    "id": "eval-09",
+    "text": "Ananya Iyer\nananya.iyer@example.dev | +91 99401 44120 | github.com/ananyaiyer\nSKILLS\nPython, PyTorch, Hugging Face, NLP, FastAPI, Docker\nEXPERIENCE\nApplied NLP Scientist - Lexicon Labs (Aug 2022 - Present)\n- Fine-tuned transformer rerankers improving MRR by 14%.\nEDUCATION\nM.Tech AI - Bengaluru Science Institute (2020 - 2022)",
+    "expected": {
+      "name": "Ananya Iyer",
+      "email": "ananya.iyer@example.dev",
+      "phone": "+91 99401 44120",
+      "skills": ["Python", "PyTorch", "Hugging Face", "Natural Language Processing", "FastAPI", "Docker"],
+      "companies": ["Lexicon Labs"],
+      "institutions": ["Bengaluru Science Institute"]
+    }
+  },
+  {
+    "id": "eval-10",
+    "text": "Marcus Brooks\nmarcus.brooks@example.dev | +1 404 555 0162\nSKILLS\nC++, Python, Computer Vision, PyTorch, Linux, Git\nEXPERIENCE\nPerception Engineer - AeroSense Robotics (Mar 2020 - Present)\n- Accelerated OpenCV stereo matching by 2.4x.\nEDUCATION\nB.S. Robotics - Piedmont Technical University (2016 - 2020)",
+    "expected": {
+      "name": "Marcus Brooks",
+      "email": "marcus.brooks@example.dev",
+      "phone": "+1 404 555 0162",
+      "skills": ["C++", "Python", "Computer Vision", "PyTorch", "Linux", "Git"],
+      "companies": ["AeroSense Robotics"],
+      "institutions": ["Piedmont Technical University"]
+    }
+  },
+  {
+    "id": "eval-11",
+    "text": "Hannah Park\nhannah.park@example.dev | +1 212 555 0181 | linkedin.com/in/hannahpark-qa\nSKILLS\nPython, Pytest, Playwright, Cypress, CI/CD, REST API\nEXPERIENCE\nQA Automation Lead - Verity Fintech (Apr 2021 - Present)\n- Reduced manual release verification from 6 hours to 18 minutes.\nEDUCATION\nB.S. Information Systems - Hudson College (2017 - 2021)",
+    "expected": {
+      "name": "Hannah Park",
+      "email": "hannah.park@example.dev",
+      "phone": "+1 212 555 0181",
+      "skills": ["Python", "Pytest", "Playwright", "Cypress", "CI/CD", "REST API"],
+      "companies": ["Verity Fintech"],
+      "institutions": ["Hudson College"]
+    }
+  },
+  {
+    "id": "eval-12",
+    "text": "Vikram Rao\nvikram.rao@example.dev | +91 97111 88201\nSKILLS\nRust, Go, Linux, Kubernetes, gRPC, PostgreSQL\nEXPERIENCE\nSystems Engineer - CoreFabric Networks (Jan 2021 - Present)\n- Rewrote telemetry collector in Rust cutting memory usage by 65%.\nEDUCATION\nB.Tech Computer Science - Hyderabad Tech University (2016 - 2020)",
+    "expected": {
+      "name": "Vikram Rao",
+      "email": "vikram.rao@example.dev",
+      "phone": "+91 97111 88201",
+      "skills": ["Rust", "Go", "Linux", "Kubernetes", "PostgreSQL"],
+      "companies": ["CoreFabric Networks"],
+      "institutions": ["Hyderabad Tech University"]
+    }
+  },
+  {
+    "id": "eval-13",
+    "text": "Chloe Bennett\nchloe.bennett@example.dev | +44 20 7946 0455 | github.com/chloebennett\nSKILLS\nJavaScript, Vue.js, TypeScript, HTML, CSS, Node.js, MongoDB\nEXPERIENCE\nWeb Engineer - Brightleaf Media (Jun 2022 - Present)\n- Built accessible editorial tools serving 500k monthly readers.\nEDUCATION\nB.Sc. Computer Science - Bristol Valley University (2019 - 2022)",
+    "expected": {
+      "name": "Chloe Bennett",
+      "email": "chloe.bennett@example.dev",
+      "phone": "+44 20 7946 0455",
+      "skills": ["JavaScript", "Vue.js", "TypeScript", "HTML", "CSS", "Node.js", "MongoDB"],
+      "companies": ["Brightleaf Media"],
+      "institutions": ["Bristol Valley University"]
+    }
+  },
+  {
+    "id": "eval-14",
+    "text": "Omar Farooq\nomar.farooq@example.dev | +1 617 555 0194\nSKILLS\nPython, Apache Spark, Kafka, AWS, SQL, Terraform\nEXPERIENCE\nData Engineer - Meridian Health (Nov 2020 - Present)\n- Built PySpark streaming pipelines ingesting 1.2 TB daily.\nEDUCATION\nM.S. Computer Science - Charles River Institute (2018 - 2020)",
+    "expected": {
+      "name": "Omar Farooq",
+      "email": "omar.farooq@example.dev",
+      "phone": "+1 617 555 0194",
+      "skills": ["Python", "Apache Spark", "Apache Kafka", "AWS", "SQL", "Terraform"],
+      "companies": ["Meridian Health"],
+      "institutions": ["Charles River Institute"]
+    }
+  },
+  {
+    "id": "eval-15",
+    "text": "Grace Lin\ngrace.lin@example.dev | +1 425 555 0140 | linkedin.com/in/gracelin-pm\nSKILLS\nSQL, Python, Tableau, BigQuery, Agile, Figma\nEXPERIENCE\nProduct Analyst - Cascade Commerce (Jul 2021 - Present)\n- Launched checkout funnel dashboards lifting conversion by 4.5%.\nEDUCATION\nB.S. Statistics - Evergreen State University (2017 - 2021)",
+    "expected": {
+      "name": "Grace Lin",
+      "email": "grace.lin@example.dev",
+      "phone": "+1 425 555 0140",
+      "skills": ["SQL", "Python", "Tableau", "BigQuery", "Agile", "Figma"],
+      "companies": ["Cascade Commerce"],
+      "institutions": ["Evergreen State University"]
+    }
+  },
+  {
+    "id": "eval-16",
+    "text": "Mateo Silva\nmateo.silva@example.dev | +1 305 555 0127\nSKILLS\nC#, Azure, SQL, Docker, Angular, TypeScript\nEXPERIENCE\nFull Stack Engineer - CoralBank Systems (Feb 2020 - Present)\n- Migrated core ledger services to Azure Kubernetes.\nEDUCATION\nB.S. Computer Science - Coastal Florida University (2016 - 2020)",
+    "expected": {
+      "name": "Mateo Silva",
+      "email": "mateo.silva@example.dev",
+      "phone": "+1 305 555 0127",
+      "skills": ["C#", "Azure", "SQL", "Docker", "Angular", "TypeScript"],
+      "companies": ["CoralBank Systems"],
+      "institutions": ["Coastal Florida University"]
+    }
+  },
+  {
+    "id": "eval-17",
+    "text": "Tessa Wright\ntessa.wright@example.dev | +1 303 555 0153 | github.com/tessawright\nSKILLS\nPython, Django, PostgreSQL, Redis, React, Docker\nEXPERIENCE\nSoftware Engineer - Summit EdTech (Mar 2021 - Present)\n- Scaled Django assessment APIs to 40,000 concurrent students.\nEDUCATION\nB.S. Computer Science - Front Range University (2017 - 2021)",
+    "expected": {
+      "name": "Tessa Wright",
+      "email": "tessa.wright@example.dev",
+      "phone": "+1 303 555 0153",
+      "skills": ["Python", "Django", "PostgreSQL", "Redis", "React", "Docker"],
+      "companies": ["Summit EdTech"],
+      "institutions": ["Front Range University"]
+    }
+  },
+  {
+    "id": "eval-18",
+    "text": "Kenji Takahashi\nkenji.takahashi@example.dev | +1 503 555 0170\nSKILLS\nPython, Flask, SQLAlchemy, Pydantic, SQLite, Pytest\nEXPERIENCE\nBackend Engineer - Timberline Tools (Sep 2022 - Present)\n- Built Flask + SQLAlchemy reporting engine with 95% pytest coverage.\nEDUCATION\nB.S. Software Engineering - Columbia Gorge Tech (2018 - 2022)",
+    "expected": {
+      "name": "Kenji Takahashi",
+      "email": "kenji.takahashi@example.dev",
+      "phone": "+1 503 555 0170",
+      "skills": ["Python", "Flask", "SQLAlchemy", "Pydantic", "SQLite", "Pytest"],
+      "companies": ["Timberline Tools"],
+      "institutions": ["Columbia Gorge Tech"]
+    }
+  },
+  {
+    "id": "eval-19",
+    "text": "Zara Hassan\nzara.hassan@example.dev | +44 20 7946 0821 | github.com/zarahassan\nSKILLS\nPython, TensorFlow, Computer Vision, Docker, GCP, FastAPI\nEXPERIENCE\nComputer Vision Engineer - SightLine AI (Jan 2021 - Present)\n- Deployed defect detection APIs on GCP cutting inspection cost by 48%.\nEDUCATION\nM.Sc. Machine Learning - Northern Crown University (2019 - 2020)",
+    "expected": {
+      "name": "Zara Hassan",
+      "email": "zara.hassan@example.dev",
+      "phone": "+44 20 7946 0821",
+      "skills": ["Python", "TensorFlow", "Computer Vision", "Docker", "GCP", "FastAPI"],
+      "companies": ["SightLine AI"],
+      "institutions": ["Northern Crown University"]
+    }
+  },
+  {
+    "id": "eval-20",
+    "text": "Noah Goldstein\nnoah.goldstein@example.dev | +1 718 555 0166 | linkedin.com/in/noahgoldstein\nSKILLS\nTypeScript, Node.js, Express.js, React, MongoDB, AWS\nEXPERIENCE\nFull Stack Software Engineer - HarborLogistics (May 2020 - Present)\n- Built Express.js shipment tracking webhooks handling 80k events/day.\nEDUCATION\nB.S. Computer Science - Metro Borough University (2016 - 2020)",
+    "expected": {
+      "name": "Noah Goldstein",
+      "email": "noah.goldstein@example.dev",
+      "phone": "+1 718 555 0166",
+      "skills": ["TypeScript", "Node.js", "Express.js", "React", "MongoDB", "AWS"],
+      "companies": ["HarborLogistics"],
+      "institutions": ["Metro Borough University"]
+    }
+  }
+]

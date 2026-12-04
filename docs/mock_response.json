@@ -1,0 +1,128 @@
+{
+  "id": "cand-demo-001",
+  "file_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "filename": "arjun_mehta_resume.pdf",
+  "file_type": "pdf",
+  "page_count": 1,
+  "ocr_used": false,
+  "verified": false,
+  "experience_years": 3.5,
+  "parsed": {
+    "name": "Arjun Mehta",
+    "email": "arjun.mehta@example.dev",
+    "phone": "+91 98201 55123",
+    "links": [
+      "https://github.com/arjunmehta-dev",
+      "https://linkedin.com/in/arjunmehta-swe"
+    ],
+    "summary": "Backend and full-stack software engineer with 3.5 years of experience building Python APIs, document pipelines, and React developer tools.",
+    "skills": [
+      "Python",
+      "FastAPI",
+      "React",
+      "TypeScript",
+      "PostgreSQL",
+      "SQLite",
+      "Docker",
+      "PyMuPDF",
+      "Git"
+    ],
+    "experience": [
+      {
+        "company": "Northstar Systems",
+        "title": "Software Engineer",
+        "dates": "2023-01 - Present",
+        "bullets": [
+          "Built FastAPI microservices processing 12,000+ daily PDF documents with 99.4% uptime.",
+          "Reduced document indexing latency by 42% using PyMuPDF block sorting and batch embeddings.",
+          "Implemented React + TypeScript review dashboards used by 35 internal analysts."
+        ]
+      },
+      {
+        "company": "Kiteworks Analytics",
+        "title": "Junior Backend Developer",
+        "dates": "2021-07 - 2022-12",
+        "bullets": [
+          "Designed SQLite and PostgreSQL schemas for candidate search and metadata filtering.",
+          "Automated pytest and GitHub Actions CI pipelines cutting regression bugs by 30%."
+        ]
+      }
+    ],
+    "education": [
+      {
+        "institution": "Pune Institute of Technology",
+        "degree": "B.Tech",
+        "field": "Computer Science",
+        "dates": "2017-08 - 2021-05",
+        "grade": "8.7 CGPA"
+      }
+    ],
+    "projects": [
+      {
+        "name": "LocalDoc Extractor",
+        "description": "Offline document parser combining Tesseract OCR fallback with Pydantic schema validation.",
+        "tech": ["Python", "PyMuPDF", "OCR", "Pydantic"],
+        "link": "https://github.com/arjunmehta-dev/localdoc"
+      }
+    ],
+    "certifications": [
+      "AWS Certified Cloud Practitioner"
+    ]
+  },
+  "field_confidence": {
+    "name": "high",
+    "email": "high",
+    "phone": "high",
+    "links": "high",
+    "summary": "high",
+    "skills": "high",
+    "experience": "high",
+    "education": "high",
+    "projects": "high",
+    "certifications": "high"
+  },
+  "source_spans": {
+    "name": {
+      "page": 1,
+      "text": "Arjun Mehta",
+      "bbox": [48.0, 42.0, 220.0, 68.0],
+      "page_width": 612.0,
+      "page_height": 792.0
+    },
+    "email": {
+      "page": 1,
+      "text": "arjun.mehta@example.dev",
+      "bbox": [48.0, 72.0, 240.0, 88.0],
+      "page_width": 612.0,
+      "page_height": 792.0
+    }
+  },
+  "ats_report": {
+    "score": 92,
+    "checks": [
+      {
+        "id": "contact_info",
+        "label": "Contact Info Present",
+        "passed": true,
+        "score": 15,
+        "max_score": 15,
+        "message": "Name, email, and phone number are clearly detectable.",
+        "suggestion": null
+      },
+      {
+        "id": "standard_headings",
+        "label": "Standard Section Headings",
+        "passed": true,
+        "score": 15,
+        "max_score": 15,
+        "message": "Found standard headings for experience, education, and skills.",
+        "suggestion": null
+      }
+    ],
+    "heuristic_note": "Heuristic score weighted across formatting, structure, quantified impact, and parsing integrity; weights are project heuristics, not an external vendor score."
+  },
+  "raw_text": "Arjun Mehta\narjun.mehta@example.dev | +91 98201 55123\n...",
+  "warnings": [],
+  "created_at": "2026-12-04T12:00:00Z",
+  "updated_at": "2026-12-04T12:00:00Z"
+}
